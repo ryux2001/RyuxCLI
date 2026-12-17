@@ -1,0 +1,24 @@
+# Rust / Cargo
+/target/
+Cargo.lock
+
+# IDE / Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Obsidian workspace state (mantiene intactas las notas .md)
+docs/.obsidian/workspace.json
+docs/.obsidian/workspace-mobile.json
+docs/.obsidian/cache
+
+# Local runtime DB / logs if ever placed inside repo
+*.db
+*.db-shm
+*.db-wal
